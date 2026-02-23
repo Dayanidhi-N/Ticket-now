@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import heroImage from "../assets/hero.jpg";
 import cardone from "../assets/cardone.png";
